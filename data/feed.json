@@ -1,19 +1,19 @@
 {
   "schema": "CASCADE_PUBLIC_FEED_1",
-  "generated_at": "2026-11-30T16:16:45.431Z",
+  "generated_at": "2026-11-30T23:27:34.352Z",
   "interval_ms": 21600000,
   "outcomes": {
     "ecb": {
       "state": "ready",
-      "checked_at": "2026-11-30T16:16:45.431Z"
+      "checked_at": "2026-11-30T23:27:34.352Z"
     },
     "cftc_fx": {
       "state": "ready",
-      "checked_at": "2026-11-30T16:16:45.431Z"
+      "checked_at": "2026-11-30T23:27:34.352Z"
     },
     "gold": {
       "state": "ready",
-      "checked_at": "2026-11-30T16:16:45.431Z"
+      "checked_at": "2026-11-30T23:27:34.352Z"
     }
   },
   "reference_inputs": {
@@ -3867,7 +3867,7 @@
   "observatory": {
     "schema": "CASCADE_OBSERVATORY_1",
     "formula_version": "DAILY_ANOMALY_2",
-    "generated_at": "2026-11-30T16:16:37.019Z",
+    "generated_at": "2026-11-30T23:27:28.631Z",
     "rows": [
       {
         "schema": "CASCADE_ECB_REFERENCE_3",
@@ -3895,7 +3895,7 @@
         "signal_role": "REFERENCE_CONTEXT_ONLY",
         "frequency": "DAILY",
         "trading_signal": "DISABLED",
-        "collected_at": "2026-11-30T16:16:37.019Z",
+        "collected_at": "2026-11-30T23:27:28.631Z",
         "history": [
           {
             "date": "2025-09-01",
@@ -7765,7 +7765,7 @@
         "signal_role": "REFERENCE_CONTEXT_ONLY",
         "frequency": "DAILY",
         "trading_signal": "DISABLED",
-        "collected_at": "2026-11-30T16:16:37.019Z",
+        "collected_at": "2026-11-30T23:27:28.631Z",
         "history": [
           {
             "date": "2025-09-01",
@@ -11635,7 +11635,7 @@
         "signal_role": "REFERENCE_CONTEXT_ONLY",
         "frequency": "DAILY",
         "trading_signal": "DISABLED",
-        "collected_at": "2026-11-30T16:16:37.019Z",
+        "collected_at": "2026-11-30T23:27:28.631Z",
         "history": [
           {
             "date": "2025-09-01",
@@ -15484,17 +15484,17 @@
       "XAUUSD": {
         "schema": "CASCADE_CFTC_CONTEXT_1",
         "instrument": "XAUUSD",
-        "report_date": "2026-11-17",
+        "report_date": "2026-11-24",
         "market_name": "GOLD - COMMODITY EXCHANGE INC.",
-        "open_interest": 407834,
-        "spec_long": 121994,
-        "spec_short": 19052,
-        "spec_net": 102942,
-        "net_oi": 0.252412,
-        "cot_bias": 0.885845,
+        "open_interest": 373563,
+        "spec_long": 122882,
+        "spec_short": 21471,
+        "spec_net": 101411,
+        "net_oi": 0.27147,
+        "cot_bias": 0.906613,
         "source_dataset_id": "CFTC_DISAGG_FUTURES_ONLY_WEEKLY",
         "report_type": "FutOnly",
-        "source_record_id": "261117088691F",
+        "source_record_id": "261124088691F",
         "rights_status": "PRODUCTION-CANDIDATE",
         "signal_role": "CONTEXT_ONLY",
         "trading_signal": "DISABLED",
@@ -15505,18 +15505,18 @@
       "ecb": {
         "status": "available",
         "reference_date": "2026-11-30",
-        "collected_at": "2026-11-30T16:16:37.019Z"
+        "collected_at": "2026-11-30T23:27:28.631Z"
       },
       "cftc": {
         "status": "available",
-        "report_date": "2026-11-17",
-        "collected_at": "2026-11-30T16:16:45.431Z"
+        "report_date": "2026-11-24",
+        "collected_at": "2026-11-30T23:27:34.352Z"
       }
     }
   },
   "weekly": {
     "schema": "CASCADE_POSITIONING_1",
-    "collected_at": "2026-11-30T16:16:31.910Z",
+    "collected_at": "2026-11-30T23:27:32.187Z",
     "source_urls": [
       "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24select=id%2Creport_date_as_yyyy_mm_dd%2Ccftc_contract_market_code%2Cmarket_and_exchange_names%2Copen_interest_all%2Casset_mgr_positions_long%2Casset_mgr_positions_short%2Clev_money_positions_long%2Clev_money_positions_short%2Cfutonly_or_combined&%24where=cftc_contract_market_code+in+%28%27097741%27%2C%27099741%27%2C%27096742%27%29+AND+report_date_as_yyyy_mm_dd+%3E%3D+%272022-01-01T00%3A00%3A00.000%27+AND+report_date_as_yyyy_mm_dd+%3C%3D+%272026-11-30T00%3A00%3A00.000%27&%24order=report_date_as_yyyy_mm_dd+ASC%2Ccftc_contract_market_code+ASC&%24limit=1000&%24offset=0"
     ],
@@ -18581,6 +18581,18 @@
             "long": 93108,
             "short": 116898
           }
+        },
+        {
+          "date": "2026-11-24",
+          "oi": 477275,
+          "asset": {
+            "long": 175922,
+            "short": 85376
+          },
+          "leveraged": {
+            "long": 97838,
+            "short": 105520
+          }
         }
       ],
       "EURUSD": [
@@ -21643,6 +21655,18 @@
             "long": 116493,
             "short": 193080
           }
+        },
+        {
+          "date": "2026-11-24",
+          "oi": 926089,
+          "asset": {
+            "long": 472947,
+            "short": 322385
+          },
+          "leveraged": {
+            "long": 125272,
+            "short": 181495
+          }
         }
       ],
       "GBPUSD": [
@@ -24704,6 +24728,18 @@
           "leveraged": {
             "long": 71766,
             "short": 42976
+          }
+        },
+        {
+          "date": "2026-11-24",
+          "oi": 258288,
+          "asset": {
+            "long": 20447,
+            "short": 119553
+          },
+          "leveraged": {
+            "long": 72815,
+            "short": 45907
           }
         }
       ]
