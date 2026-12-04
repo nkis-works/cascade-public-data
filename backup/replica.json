@@ -1,23 +1,23 @@
 {
   "schema": "PUBLIC_MARKET_REPLICA_1",
-  "slot": 83166,
-  "published_at": "2026-12-04T15:25:33.712Z",
+  "slot": 83167,
+  "published_at": "2026-12-04T18:06:53.110Z",
   "repository": "nkis-works/cascade-public-data",
   "files": {
     "feed": {
       "path": "/data/feed.json",
-      "sha256": "78d277bcbff1a47fce6f3d6c1bf44a72b735c16628ce8217f28231f22e8859f4",
-      "generated_at": "2026-12-04T15:25:27.417Z"
+      "sha256": "2e314bb3345e9672d2a2e975256c74d9ec659341e7b0781931248d3a14117f30",
+      "generated_at": "2026-12-04T18:06:40.750Z"
     },
     "oil": {
       "path": "/data/oil.json",
-      "sha256": "8b28a841162a98999af0d39e9f0faaa9c9b665c75427abf79f8af34769cefda7",
-      "generated_at": "2026-12-04T15:25:27.441Z"
+      "sha256": "cf190e919c5b8b17f0129792c76a45363b976b2890fc4462dc6f451737c26bc3",
+      "generated_at": "2026-12-04T18:06:40.771Z"
     },
     "commodities": {
       "path": "/data/commodities.json",
-      "sha256": "de90b11025069c19b06b18e15cd3581aad06894be4ae40a5cdd53bc5a7843063",
-      "generated_at": "2026-12-04T15:25:31.368Z"
+      "sha256": "8b989fc52a7758afc05baccdd3e261dc5b8d612e9c55be1d6b42f6af0829fbc8",
+      "generated_at": "2026-12-04T18:06:45.052Z"
     }
   }
 }
