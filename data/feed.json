@@ -1,19 +1,19 @@
 {
   "schema": "CASCADE_PUBLIC_FEED_1",
-  "generated_at": "2026-12-19T18:56:00.747Z",
+  "generated_at": "2026-12-19T22:16:22.991Z",
   "interval_ms": 21600000,
   "outcomes": {
     "ecb": {
       "state": "ready",
-      "checked_at": "2026-12-19T18:56:00.747Z"
+      "checked_at": "2026-12-19T22:16:22.991Z"
     },
     "cftc_fx": {
-      "state": "ready",
-      "checked_at": "2026-12-19T18:56:00.747Z"
+      "state": "failed",
+      "checked_at": "2026-12-19T22:16:22.991Z"
     },
     "gold": {
-      "state": "ready",
-      "checked_at": "2026-12-19T18:56:00.747Z"
+      "state": "failed",
+      "checked_at": "2026-12-19T22:16:22.991Z"
     }
   },
   "reference_inputs": {
@@ -3867,7 +3867,7 @@
   "observatory": {
     "schema": "CASCADE_OBSERVATORY_1",
     "formula_version": "DAILY_ANOMALY_2",
-    "generated_at": "2026-12-19T18:56:00.735Z",
+    "generated_at": "2026-12-19T22:16:22.974Z",
     "rows": [
       {
         "schema": "CASCADE_ECB_REFERENCE_3",
@@ -3895,7 +3895,7 @@
         "signal_role": "REFERENCE_CONTEXT_ONLY",
         "frequency": "DAILY",
         "trading_signal": "DISABLED",
-        "collected_at": "2026-12-19T18:56:00.735Z",
+        "collected_at": "2026-12-19T22:16:22.974Z",
         "history": [
           {
             "date": "2025-09-19",
@@ -7765,7 +7765,7 @@
         "signal_role": "REFERENCE_CONTEXT_ONLY",
         "frequency": "DAILY",
         "trading_signal": "DISABLED",
-        "collected_at": "2026-12-19T18:56:00.735Z",
+        "collected_at": "2026-12-19T22:16:22.974Z",
         "history": [
           {
             "date": "2025-09-19",
@@ -11635,7 +11635,7 @@
         "signal_role": "REFERENCE_CONTEXT_ONLY",
         "frequency": "DAILY",
         "trading_signal": "DISABLED",
-        "collected_at": "2026-12-19T18:56:00.735Z",
+        "collected_at": "2026-12-19T22:16:22.974Z",
         "history": [
           {
             "date": "2025-09-19",
@@ -15505,7 +15505,7 @@
       "ecb": {
         "status": "available",
         "reference_date": "2026-12-18",
-        "collected_at": "2026-12-19T18:56:00.735Z"
+        "collected_at": "2026-12-19T22:16:22.974Z"
       },
       "cftc": {
         "status": "available",
